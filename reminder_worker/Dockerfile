@@ -9,4 +9,4 @@ RUN pipenv install --system --deploy
 
 COPY . .
 
-CMD ["python", "worker.py"]
+CMD ["python", "-u", "worker.py"]
