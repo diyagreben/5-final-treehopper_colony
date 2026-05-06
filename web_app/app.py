@@ -32,4 +32,5 @@ def load_user(user_id):
     return User(user_data) if user_data else None
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5004)
+    port = int(os.getenv("PORT", 5004))
+    app.run(host="0.0.0.0", port=port)
